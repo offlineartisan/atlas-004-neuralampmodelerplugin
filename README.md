@@ -1,10 +1,16 @@
 # atlas-004-neuralampmodelerplugin
 
-Official Neural Amp Modeler (NAM) guitar amp & pedal loader
+**Valve capture** · Load a NAM model and shape the cabinet response.
+
+![Atlas 004 Valve capture CLAP editor with Preamp, Sag, Presence and Cabinet controls](docs/screenshot.png)
+
+[More in Amps and pedals](https://github.com/offlineartisan/gedk-atlas#amps-and-pedals) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [sdatkinson/NeuralAmpModelerPlugin](https://github.com/sdatkinson/NeuralAmpModelerPlugin) (MIT) as a real-time stereo CLAP plugin (Audio Effect) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — Official Neural Amp Modeler (NAM) guitar amp & pedal loader
 
 ## Download (Linux & macOS CLAP)
 
