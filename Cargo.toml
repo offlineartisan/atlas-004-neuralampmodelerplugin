@@ -1,6 +1,6 @@
 [package]
 name = "atlas-004-neuralampmodelerplugin"
-version = "0.5.0"
+version = "0.5.1"
 edition = "2024"
 license = "MIT"
 description = "Official Neural Amp Modeler (NAM) guitar amp & pedal loader"
